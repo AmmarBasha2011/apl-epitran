@@ -1,20 +1,20 @@
 {
-  "name": "epitran",
-  "package": "epitran",
-  "version": "1.0.0",
-  "title": "مكتبة epitran — مكتبة epitran للغة APL للغة APL",
-  "description": "مكتبة epitran للغة APL. كلمات عربية للغة APL تلف حزمة epitran.",
-  "entry": "epitran_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "epitran"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "epitran"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-epitran"
+ "name": "epitran",
+ "package": "epitran",
+ "version": "1.0.0",
+ "title": "مكتبة epitran للغة APL",
+ "description": "مكتبة epitran للغة APL. كلمات عربية للغة APL تلف حزمة epitran.",
+ "entry": "epitran_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "epitran"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "epitran"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-epitran"
 }
