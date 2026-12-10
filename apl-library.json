@@ -3,7 +3,7 @@
  "package": "epitran",
  "version": "1.0.0",
  "title": "مكتبة epitran للغة APL",
- "description": "مكتبة epitran للغة APL. كلمات عربية للغة APL تلف حزمة epitran.",
+ "description": "نسخ اللغات إلى الأبجدية الصوتية الدولية بأسماء عربية: التحويل الصوتي وقوائمه.",
  "entry": "epitran_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
